@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Regole | Scarabeo</title>
-  <link rel="stylesheet" href="stile.css">
+  <link rel="stylesheet" href="{{url_for('static',filename='stile.css')}}">
 </head>
 <body>
   <div class="intestazione">
@@ -12,10 +12,10 @@
   </div>
 
   <div class="menu">
-    <a href="index.html">Home</a>
-    <a href="gioco.html">Il gioco</a>
-    <a href="classifiche.html">Classifiche</a>
-    <a href="regole.html">Regole</a>
+    <a href="{{url_for ('index')}}">Home</a>
+    <a href="{{url_for ('gioco')}}">Il gioco</a>
+    <a href="{{url_for ('classifiche')}}">Classifiche</a>
+    <a href="{{url_for ('regole')}}">Regole</a>
   </div>
 
   <div class="contenuto">

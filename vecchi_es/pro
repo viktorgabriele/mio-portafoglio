@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <form action="/iscrizione" method="post">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Mario">
+        </form>
+    </body>
+</html>
