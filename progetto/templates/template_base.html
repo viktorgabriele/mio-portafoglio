@@ -1,0 +1,19 @@
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <title>{% block titolo %}{% endblock %}</title>
+  <link rel="stylesheet" href="{{url_for('static',filename='stile.css')}}">
+</head>
+<body>
+  <h1 class="intestazione">Il mio sito di Scarabeo</h1>
+  <div class="menu">
+    <a href="{{url_for ('index')}}">Home</a>
+    <a href="{{url_for ('gioco')}}">Il gioco</a>
+    <a href="{{url_for ('classifiche')}}">Classifiche</a>
+    <a href="{{url_for ('regole')}}">Regole</a>
+  </div>
+  {% block contenuto %}{% endblock %}
+
+  <footer>© Il mio sito</footer>
+</body>
+</html>

@@ -1,11 +1,7 @@
-<!DOCTYPE html>
-<html lang="it">
-<head>
-  <meta charset="UTF-8">
-  <title>Classifiche | Scarabeo</title>
-  <link rel="stylesheet" href="{{url_for('static',filename='stile.css')}}">
-</head>
-<body>
+{% extends "base.html" %}
+{% block titolo %} Classifiche | Scarabeo {% endblock %}
+{% block contenuto %}
+
   <div class="intestazione">
     <h1>Le classifiche</h1>
     <p>Risultati di esempio</p>
@@ -22,12 +18,8 @@
     <p>Questa tabella mostra alcuni dati inventati per il progetto.</p>
     <table>
       <tr><th>Posizione</th><th>Giocatore</th><th>Punti</th></tr>
-      <tr><td>1</td><td>Luna</td><td>2450</td></tr>
-      <tr><td>2</td><td>Marco</td><td>2180</td></tr>
-      <tr><td>3</td><td>Sara</td><td>1940</td></tr>
     </table>
   </div>
 
   <div class="piede">Scarabeo - Viktro Gabriele</div>
-</body>
-</html>
+{% endblock %}

@@ -1,19 +1,6 @@
-<!DOCTYPE html>
-<html lang="it">
-<head>
-  <meta charset="UTF-8">
-  <title>Scarabeo</title>
-  <link rel="stylesheet" href="{{url_for('static',filename='stile.css')}}">
-</head>
-<body>
-  <h1 class="intestazione">Il mio sito di Scarabeo</h1>
-  <div class="menu">
-    <a href="{{url_for ('index')}}">Home</a>
-    <a href="{{url_for ('gioco')}}">Il gioco</a>
-    <a href="{{url_for ('classifiche')}}">Classifiche</a>
-    <a href="{{url_for ('regole')}}">Regole</a>
-  </div>
-
+{% extends "base.html" %}
+{% block titolo %} Scarabeo {% endblock %}
+{% block contenuto %}
   <div class="contenuto">
     <h2>Benvenuti!</h2>
     <p>In questo sito si gioca a Scarabeo, un gioco in cui si formano parole usando delle lettere.</p>
@@ -25,7 +12,4 @@
       <li>Nelle regole si spiega come si gioca.</li>
     </ul>
   </div>
-
-  <div class="piede">Scarabeo - Viktro Gabriele</div>
-</body>
-</html>
+{% endblock %}

@@ -1,11 +1,7 @@
-<!DOCTYPE html>
-<html lang="it">
-<head>
-  <meta charset="UTF-8">
-  <title>Il gioco | Scarabeo</title>
-  <link rel="stylesheet" href="{{url_for('static',filename='stile.css')}}">
-</head>
-<body>
+{% extends "base.html" %}
+{% block titolo %} Il gioco | Scarabeo {% endblock %}
+{% block contenuto %}
+
   <div class="intestazione">
     <h1>Il gioco</h1>
     <p>La pagina dove si compongono le parole</p>
@@ -46,5 +42,4 @@
   </div>
 
   <div class="piede">Scarabeo - Viktro Gabriele</div>
-</body>
-</html>
+{% endblock %}

@@ -1,0 +1,16 @@
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <title>{% block titolo %}Il mio sito{% endblock %}</title>
+</head>
+<body>
+  <header>
+    <h1>Il mio sito</h1>
+    <a href="/">Home</a> · <a href="/chi-sono">Chi sono</a> · <a href="/progetti">Progetti</a>
+  </header>
+
+  {% block contenuto %}{% endblock %}
+
+  <footer>© Il mio sito</footer>
+</body>
+</html>
