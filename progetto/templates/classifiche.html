@@ -1,25 +1,14 @@
 {% extends "base.html" %}
 {% block titolo %} Classifiche | Scarabeo {% endblock %}
 {% block contenuto %}
-
-  <div class="intestazione">
-    <h1>Le classifiche</h1>
+  <div>
+    <h2>Le classifiche</h2>
     <p>Risultati di esempio</p>
   </div>
-
-  <div class="menu">
-    <a href="{{url_for ('index')}}">Home</a>
-    <a href="{{url_for ('gioco')}}">Il gioco</a>
-    <a href="{{url_for ('classifiche')}}">Classifiche</a>
-    <a href="{{url_for ('regole')}}">Regole</a>
-  </div>
-
   <div class="contenuto">
     <p>Questa tabella mostra alcuni dati inventati per il progetto.</p>
     <table>
       <tr><th>Posizione</th><th>Giocatore</th><th>Punti</th></tr>
     </table>
   </div>
-
-  <div class="piede">Scarabeo - Viktro Gabriele</div>
 {% endblock %}

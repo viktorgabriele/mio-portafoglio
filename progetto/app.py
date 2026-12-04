@@ -1,16 +1,20 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, request
 app=Flask(__name__)
+menu = [("index", "Home"), ("gioco", "Il gioco"),
+        ("classifiche", "Classifiche"), ("regole", "Regole")]
+
 @app.route("/")
 def index():
-    return render_template("index.html")
-@app.route("/gioco")
+    return render_template("index.html", menu=menu)
+@app.route("/gioco", methods=["GET", "POST"])
 def gioco():
-    return render_template("gioco.html")
+    nome = request.form.get("nome", "").strip()
+    return render_template("gioco.html", menu=menu, nome=nome)
 @app.route("/classifiche")
 def classifiche():
-    return render_template("classifiche.html")
+    return render_template("classifiche.html", menu=menu)
 @app.route("/regole")
 def regole():
-    return render_template("regole.html")
+    return render_template("regole.html", menu=menu)
 if __name__=="__main__":
     app.run(debug=True)

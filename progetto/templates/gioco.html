@@ -1,20 +1,17 @@
 {% extends "base.html" %}
 {% block titolo %} Il gioco | Scarabeo {% endblock %}
 {% block contenuto %}
-
-  <div class="intestazione">
-    <h1>Il gioco</h1>
+  <div>
+    <h2>Il gioco</h2>
     <p>La pagina dove si compongono le parole</p>
   </div>
-
-  <div class="menu">
-    <a href="{{url_for ('index')}}">Home</a>
-    <a href="{{url_for ('gioco')}}">Il gioco</a>
-    <a href="{{url_for ('classifiche')}}">Classifiche</a>
-    <a href="{{url_for ('regole')}}">Regole</a>
-  </div>
-
   <div class="contenuto">
+    <form method="post" class="scheda">
+      <label for="nome">Nome del giocatore</label>
+      <input id="nome" name="nome" required>
+      <button type="submit">Conferma</button>
+    </form>
+    {% if nome %}<p>Ciao {{ nome }}!</p>{% endif %}
     <p>Questo è un esempio di come potrebbe apparire il tabellone.</p>
     <div class="scheda">
       <h2>Tabellone</h2>
@@ -40,6 +37,4 @@
     </div>
     <p class="evidenziato">Per ora il tabellone è solo una parte dello scheletro del sito e non funziona come un vero gioco.</p>
   </div>
-
-  <div class="piede">Scarabeo - Viktro Gabriele</div>
 {% endblock %}

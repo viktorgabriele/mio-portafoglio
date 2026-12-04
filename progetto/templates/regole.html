@@ -1,19 +1,10 @@
 {% extends "base.html" %}
 {% block titolo %} Regole | Scarabeo {% endblock %}
 {% block contenuto %}
-
-  <div class="intestazione">
-    <h1>Le regole</h1>
+  <div>
+    <h2>Le regole</h2>
     <p>Come si gioca a Scarabeo</p>
   </div>
-
-  <div class="menu">
-    <a href="{{url_for ('index')}}">Home</a>
-    <a href="{{url_for ('gioco')}}">Il gioco</a>
-    <a href="{{url_for ('classifiche')}}">Classifiche</a>
-    <a href="{{url_for ('regole')}}">Regole</a>
-  </div>
-
   <div class="contenuto">
     <h2>Obiettivo</h2>
     <p>Formare parole con le lettere e ottenere punti.</p>
@@ -23,6 +14,4 @@
     <p>Ogni lettera può valere un certo numero di punti. Vince chi alla fine ottiene più punti.</p>
     <p class="evidenziato">Queste sono regole introduttive per presentare il progetto.</p>
   </div>
-
-  <div class="piede">Scarabeo - Viktro Gabriele</div>
 {% endblock %}
