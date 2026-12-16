@@ -16,5 +16,12 @@ def classifiche():
 @app.route("/regole")
 def regole():
     return render_template("regole.html", menu=menu)
+@app.route("/nik", methods=["GET","POST"])
+def nik():
+    if request.method == "POST":
+        nome = request.form["nome"]
+        return render_template("risposta.html", nome=nome)
+    return render_template("form.html")
 if __name__=="__main__":
     app.run(debug=True)
+
