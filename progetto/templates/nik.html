@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+  {% block titolo %}<title style="text-align: center;">Inserisci il tuo nickname per continuare</title>{% endblock %}
+  {% block contenuto %}
+  <form action="/classifica" method="POST" style="text-align: center;" >
+    <label for="nome">inserisci il tuo nickname</label>
+    <input type="text" id="casellaNome" name="nome">
+    <button type="submit">Invia</button>
+  </form>
+  <h1 style="text-align: center;"><a href="{{ url_for('wordle') }}">annulla</a></h1>
+
+
+ {% endblock %}
